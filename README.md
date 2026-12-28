@@ -1,159 +1,350 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:171020,50:30203F,100:63468A&height=190&section=header&text=JIULIA%20SEVERI&fontSize=45&fontColor=E9DDF7&fontAlignY=42&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE&descSize=13&descColor=C5A5EA&descAlignY=65" alt="Jiulia Severi Banner"/>
-
-<br><br>
-
-<p>
-  <strong>Computer Science Student</strong>
-  <br>
-  <sub>Exploring data, building knowledge and creating meaningful insights.</sub>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:130D1C,45:30203F,100:7656A6&height=210&section=header&text=JIULIA%20SEVERI&fontSize=48&fontColor=F5EDFF&fontAlignY=40&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE%20%7C%20DATA%20SCIENCE&descSize=12&descColor=D9C5F2&descAlignY=63"/>
 
 <br>
 
+<img src="https://img.shields.io/badge/COMPUTER%20SCIENCE-30203F?style=for-the-badge&logo=code&logoColor=D9C5F2"/>
+<img src="https://img.shields.io/badge/13%20CERTIFICATIONS-30203F?style=for-the-badge&logo=academia&logoColor=D9C5F2"/>
+<img src="https://img.shields.io/badge/DATA%20ENTHUSIAST-30203F?style=for-the-badge&logo=databricks&logoColor=D9C5F2"/>
+
+<br><br>
+
+<a href="#about-me">About</a> •
+<a href="#technical-skills">Skills</a> •
+<a href="#areas-of-interest">Interests</a> •
+<a href="#education">Education</a> •
+<a href="#certifications">Certifications</a> •
+<a href="#currently-learning">Learning</a> •
+<a href="#contact">Contact</a>
+
+<br><br>
+
 <a href="mailto:jiuliaseveri@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-30203F?style=for-the-badge&logo=gmail&logoColor=C5A5EA" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL-30203F?style=for-the-badge&logo=gmail&logoColor=E9DDF7"/>
 </a>
-&nbsp;
+
 <a href="https://github.com/JiuliaSev">
-  <img src="https://img.shields.io/badge/GITHUB-30203F?style=for-the-badge&logo=github&logoColor=C5A5EA" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-30203F?style=for-the-badge&logo=github&logoColor=E9DDF7"/>
 </a>
 
 </div>
 
 <br>
 
-<h2>
-  <img src="https://img.shields.io/badge/01-8B6BB1?style=flat-square" alt="01"/>
-  &nbsp; About Me
-</h2>
+---
+
+<h2 id="about-me">01. About Me</h2>
+
+I'm a Computer Science undergraduate student passionate about **Data Analytics, Business Intelligence and Data Science**.
+
+My academic and technical background has allowed me to develop knowledge in programming, relational databases, statistics and data analysis.
+
+I enjoy working with data, exploring patterns, understanding business problems and transforming information into meaningful insights.
+
+My main interests include:
+
+- **Data Analytics:** Exploratory Data Analysis, statistics and data visualization.
+- **Business Intelligence:** Dashboards, KPIs, DAX and business insights.
+- **Data Science:** Statistical analysis, Python and machine learning fundamentals.
+- **Database Management:** SQL, relational modeling and database programming.
+
+I have completed **13 professional certifications** across programming, database management, cloud computing, entrepreneurship and productivity, complementing my academic background.
+
+I'm continuously expanding my technical knowledge through practical learning, academic studies and professional development.
+
+<br>
+
+---
+
+<h2 id="technical-skills">02. Technical Skills</h2>
+
+<h3>Programming Languages</h3>
 
 <p>
-  I'm a Computer Science student interested in <strong>Data Analytics</strong>,
-  <strong>Business Intelligence</strong>, and <strong>Data Science</strong>.
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="48"/>
+</p>
+
+<h3>Databases & Database Programming</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,oracle,mongodb&theme=dark" height="48"/>
 </p>
 
 <p>
-  My academic journey has allowed me to develop knowledge in
-  programming, database management, statistics, and data analysis.
-  I'm continuously expanding my skills through practical projects
-  and independent learning.
+<img src="https://img.shields.io/badge/SQL-30203F?style=for-the-badge&logo=databricks&logoColor=C5A5EA"/>
+<img src="https://img.shields.io/badge/SQL%20Server-30203F?style=for-the-badge&logo=microsoftsqlserver&logoColor=C5A5EA"/>
+<img src="https://img.shields.io/badge/T--SQL-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/PL--SQL-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cassandra-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Riak-30203F?style=flat-square"/>
+</p>
+
+<h3>Data Analytics & Business Intelligence</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-30203F?style=for-the-badge&logo=powerbi&logoColor=E9DDF7"/>
+<img src="https://img.shields.io/badge/Pandas-30203F?style=for-the-badge&logo=pandas&logoColor=C5A5EA"/>
+<img src="https://img.shields.io/badge/Matplotlib-30203F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-30203F?style=for-the-badge"/>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/DAX-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power%20Query-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Excel-30203F?style=flat-square&logo=microsoftexcel&logoColor=C5A5EA"/>
+<img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Statistics-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data%20Visualization-30203F?style=flat-square"/>
+</p>
+
+<h3>Cloud Computing</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" height="48"/>
+<img src="https://img.shields.io/badge/AWS%20Cloud%20Foundations-30203F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cloud%20Security-30203F?style=flat-square"/>
+</p>
+
+<h3>Development & Design Tools</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,figma&theme=dark" height="48"/>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Canva-30203F?style=flat-square&logo=canva&logoColor=C5A5EA"/>
+<img src="https://img.shields.io/badge/n8n-30203F?style=flat-square&logo=n8n&logoColor=C5A5EA"/>
+<img src="https://img.shields.io/badge/Word-30203F?style=flat-square&logo=microsoftword"/>
+<img src="https://img.shields.io/badge/PowerPoint-30203F?style=flat-square&logo=microsoftpowerpoint"/>
+<img src="https://img.shields.io/badge/UX%2FUI%20Design-30203F?style=flat-square"/>
 </p>
 
 <br>
 
-<h2>
-  <img src="https://img.shields.io/badge/02-8B6BB1?style=flat-square" alt="02"/>
-  &nbsp; Technical Skills
-</h2>
+---
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Programming &amp; Databases</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=python,postgres&theme=dark" alt="Python and PostgreSQL"/>
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/SQL-30203F?style=flat-square&logo=databricks&logoColor=C5A5EA" alt="SQL"/>
-        <img src="https://img.shields.io/badge/T--SQL-30203F?style=flat-square" alt="T-SQL"/>
-        <img src="https://img.shields.io/badge/PL--SQL-30203F?style=flat-square" alt="PL-SQL"/>
-        <img src="https://img.shields.io/badge/Oracle-30203F?style=flat-square" alt="Oracle"/>
-        <img src="https://img.shields.io/badge/SQL_Server-30203F?style=flat-square" alt="SQL Server"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Data &amp; Business Intelligence</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=anaconda&theme=dark" alt="Anaconda"/>
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Power_BI-30203F?style=flat-square" alt="Power BI"/>
-        <img src="https://img.shields.io/badge/Pandas-30203F?style=flat-square&logo=pandas&logoColor=C5A5EA" alt="Pandas"/>
-        <img src="https://img.shields.io/badge/NumPy-30203F?style=flat-square&logo=numpy&logoColor=C5A5EA" alt="NumPy"/>
-        <img src="https://img.shields.io/badge/DAX-30203F?style=flat-square" alt="DAX"/>
-        <img src="https://img.shields.io/badge/Excel-30203F?style=flat-square" alt="Excel"/>
-        <img src="https://img.shields.io/badge/Matplotlib-30203F?style=flat-square" alt="Matplotlib"/>
-        <img src="https://img.shields.io/badge/Seaborn-30203F?style=flat-square" alt="Seaborn"/>
-      </p>
-    </td>
-  </tr>
+<h2 id="areas-of-interest">03. Areas of Interest</h2>
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+<h2>📊</h2>
+
+<strong>Data Analytics</strong>
+
+<br><br>
+
+<sub>Exploring datasets, identifying patterns, statistical analysis and visualization.</sub>
+
+</td>
+
+<td width="33%" align="center">
+
+<h2>📈</h2>
+
+<strong>Business Intelligence</strong>
+
+<br><br>
+
+<sub>Dashboards, KPIs, business analysis and data-driven decisions.</sub>
+
+</td>
+
+<td width="33%" align="center">
+
+<h2>🧠</h2>
+
+<strong>Data Science</strong>
+
+<br><br>
+
+<sub>Statistical methods, predictive analysis and machine learning.</sub>
+
+</td>
+</tr>
 </table>
 
 <br>
 
-<h2>
-  <img src="https://img.shields.io/badge/03-8B6BB1?style=flat-square" alt="03"/>
-  &nbsp; Areas of Interest
-</h2>
+---
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%">
-      <h3>📊</h3>
-      <strong>Data Analytics</strong>
-      <br>
-      <sub>Exploration, statistics, and visualization.</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>📈</h3>
-      <strong>Business Intelligence</strong>
-      <br>
-      <sub>Dashboards, KPIs, and insights.</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>🗄️</h3>
-      <strong>Databases</strong>
-      <br>
-      <sub>SQL, modeling, and data management.</sub>
-    </td>
-  </tr>
-</table>
+<h2 id="education">04. Education</h2>
+
+<details open>
+<summary><strong>Computer Science | Undergraduate Degree</strong></summary>
 
 <br>
 
-<h2>
-  <img src="https://img.shields.io/badge/04-8B6BB1?style=flat-square" alt="04"/>
-  &nbsp; Education
-</h2>
+Undergraduate education currently in progress.
 
-<table width="100%">
-  <tr>
-    <td>
-      <p>
-        <strong>Computer Science</strong><br>
-        <sub>Undergraduate Degree · In Progress</sub>
-      </p>
-      <p>
-        <strong>Information Technology</strong><br>
-        <sub>Technical High School Education</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+**Focus areas:**
+
+- Programming and software development.
+- Relational database management.
+- Statistics and exploratory data analysis.
+- Business Intelligence.
+- Data analysis and computational problem-solving.
+
+</details>
+
+<details>
+<summary><strong>Technical High School in Information Technology</strong></summary>
 
 <br>
 
-<h2>
-  <img src="https://img.shields.io/badge/05-8B6BB1?style=flat-square" alt="05"/>
-  &nbsp; Contact
-</h2>
+Technical education with three completed professional qualifications:
+
+- **Computer Support and Maintenance Assistant**
+- **Network Operations Assistant**
+- **Computer Applications Development Assistant**
+
+The program provided a technical foundation in hardware, computer maintenance, network infrastructure, programming logic and application development.
+
+</details>
+
+<br>
+
+---
+
+<h2 id="certifications">05. Certifications & Professional Development</h2>
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/13-COMPLETED%20CERTIFICATIONS-7656A6?style=for-the-badge&logo=academia&logoColor=white"/>
+
+<br><br>
+
+<sub>Professional development through technical education, specialized training and continuous learning.</sub>
+
+</div>
+
 <br>
 
+<details open>
+<summary><strong>Programming & Technology</strong></summary>
+
+<br>
+
+| Certification | Institution | Year |
+|---|---|---|
+| Fundamentos de Python 1 | Cisco Networking Academy | 2025 |
+| Assistente de Desenvolvimento de Aplicativos Computacionais | Senac | 2024 |
+| Assistente de Suporte e Manutenção de Computadores | Senac | 2022 |
+| Assistente de Operação de Redes | Senac | 2023 |
+
+</details>
+
+<details>
+<summary><strong>Database Management & Oracle</strong></summary>
+
+<br>
+
+| Certification | Institution | Year |
+|---|---|---|
+| Oracle Database 19c – SQL Fundamentals | Training Education | 2026 |
+| Oracle Database 19c – PL/SQL | Training Education | 2026 |
+| Oracle Database 19c – Administration I | Training Education | 2026 |
+
+</details>
+
+<details>
+<summary><strong>Cloud Computing & Security</strong></summary>
+
+<br>
+
+| Certification | Institution | Year |
+|---|---|---|
+| AWS Academy Cloud Foundations | AWS Academy | 2026 |
+| AWS Academy Cloud Security Foundations | AWS Academy | 2026 |
+
+</details>
+
+<details>
+<summary><strong>Business & Entrepreneurship</strong></summary>
+
+<br>
+
+| Certification | Institution | Year |
+|---|---|---|
+| Discovering Entrepreneurship | Cisco Networking Academy | 2026 |
+| Empreenda Senac SMP | Senac SMP | 2024 |
+
+</details>
+
+<details>
+<summary><strong>Productivity & Communication</strong></summary>
+
+<br>
+
+| Certification | Institution | Year |
+|---|---|---|
+| Excel na Prática | Fundação Bradesco | 2026 |
+| Oficina de Redação | Senac SMP | 2024 |
+
+</details>
+
+<br>
+
+---
+
+<h2 id="currently-learning">06. Currently Learning</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CONTINUOUS%20LEARNING-7656A6?style=for-the-badge&logo=bookstack&logoColor=white"/>
+
+</div>
+
+<br>
+
+<details open>
+<summary><strong>Power BI for Business Intelligence & Data Science</strong></summary>
+
+<br>
+
+**Institution:** Data Science Academy
+
+Currently developing knowledge in:
+
+- Data transformation and preparation.
+- Power Query.
+- Data modeling.
+- DAX.
+- Data visualization.
+- Interactive dashboards and reports.
+
+</details>
+
+<br>
+
+My learning journey also involves continuously improving my knowledge of Python, SQL, statistics, database management and analytical techniques.
+
+---
+
+<h2 id="contact">07. Let's Connect</h2>
+
+<div align="center">
+
+I'm always interested in learning, exchanging knowledge and connecting with people in technology and data.
+
+<br><br>
+
 <a href="mailto:jiuliaseveri@gmail.com">
-  <img src="https://img.shields.io/badge/jiuliaseveri%40gmail.com-30203F?style=for-the-badge&logo=gmail&logoColor=C5A5EA" alt="Email Jiulia"/>
+<img src="https://img.shields.io/badge/Email-7656A6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/JiuliaSev">
+<img src="https://img.shields.io/badge/GitHub-30203F?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
 
-<sub>Always learning. Always evolving.</sub>
+<sub>Turning curiosity into knowledge and data into insights.</sub>
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:63468A,100:171020&height=65&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7656A6,100:130D1C&height=85&section=footer"/>
 
 </div>
